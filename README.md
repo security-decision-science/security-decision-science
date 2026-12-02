@@ -34,7 +34,7 @@ Everything is free: **notebooks and a set of open tools**.
 - **Docs (this site):** https://security-decision-science.github.io/security-decision-science/
 - **Tools:** https://github.com/security-decision-science/security-decision-labs
 - **Library (pip):** https://github.com/security-decision-science/decision-security · PyPI → https://pypi.org/project/decision-security/
-- **Related:** [Agent-based FAIR-CAM simulation](https://github.com/security-decision-science/security-decision-labs/blob/main/tools/control-systems-agent-based-model/) ([paper](https://arxiv.org/abs/2605.26597))
+- **Related:** [Agent-based FAIR-CAM simulation](https://github.com/security-decision-science/security-decision-labs/tree/main/tools/control-systems-agent-based-model/) ([paper](https://arxiv.org/abs/2605.26597))
 - **Blog (Medium):** https://medium.com/apropos-security
 - **Author:** [Laura Voicu](https://www.linkedin.com/in/voiculaura/)
 

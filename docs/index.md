@@ -6,7 +6,7 @@ By [Laura Voicu](https://www.linkedin.com/in/voiculaura/) — practical notebook
 - **Library (pip):** `decision-security`
 - **Tools:** [security-decision-labs](https://github.com/security-decision-science/security-decision-labs)
 - **Blog (Medium):** [Apropos Security](https://medium.com/apropos-security)
-- **Related:** [Agent-based FAIR-CAM simulation](https://github.com/security-decision-science/security-decision-labs/blob/main/tools/control-systems-agent-based-model/) ([paper](https://arxiv.org/abs/2605.26597))
+- **Related:** [Agent-based FAIR-CAM simulation](https://github.com/security-decision-science/security-decision-labs/tree/main/tools/control-systems-agent-based-model/) ([paper](https://arxiv.org/abs/2605.26597))
 
 ## Part 0 — Prerequisites
 
